@@ -51,3 +51,6 @@ while running:
     clock.tick(60)
 
 pygame.quit()
+git add -A
+git commit -m "Session 3: catch the ball"
+git push
